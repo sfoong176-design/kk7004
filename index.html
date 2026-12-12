@@ -1,3 +1,4 @@
+
 index.html
 <!DOCTYPE html>
 <html lang="ko">
@@ -10,14 +11,14 @@ index.html
     <!-- ================================================================= -->
     <script>
         // 1. 해당 하부 페이지에서 노출할 지역명
-       const TARGET_REGION = "안산시";
+       const TARGET_REGION = "의왕시";
         // 2. 해당 하부 페이지의 실제 GitHub 대표 URL (슬래시 유무에 유의해 정확히 기입)
         const PAGE_URL = window.location.href;
     </script>
     <!-- ================================================================= -->
     <!-- [기본 공통 문구 설정] -->
     <script>
-        const TITLE_TEXT = '하수구막힘 뚫는 업체';
+        const TITLE_TEXT = '하수구막힘 뚫음';
         const SUB_DESC = '전지역 싱크대·배수구 역류 완벽 해결. 24시 긴급출동 30분 도착, 고압세척 및 배관내시경 기반 정밀 통수 전문 마스터입니다.';
         const FULL_TITLE = `${TARGET_REGION} ${TITLE_TEXT} | 24시 긴급출동`;
         const FULL_DESC = `${TARGET_REGION} ${TITLE_TEXT}. ${SUB_DESC}`;
@@ -1081,3 +1082,26 @@ index.html
         }
     </script>
 </body>
+<!-- 페이지 맨 아래 사업자 정보 푸터 -->
+<footer class="biz-footer" aria-label="사업자 정보">
+  <p class="biz-footer__text">
+    1: 하나로네트워크 · 2: 산호대로955,102-2606 · 3: 이@상 · 4.등록: 703-54-00553
+  </p>
+</footer>
+<style>
+  .biz-footer {
+    width: 100%;
+    padding: 16px 12px;
+    margin-top: 32px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    text-align: center;
+    background: transparent;
+  }
+  .biz-footer__text {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #777777;
+    word-break: keep-all;
+  }
+</style>
